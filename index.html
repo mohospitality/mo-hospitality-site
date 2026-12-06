@@ -206,13 +206,28 @@ section{scroll-margin-top:92px}
     el.classList.add('reveal'); revealables.push(el);
   });
   document.querySelectorAll('.rule, .ar-rule').forEach(function(r){ r.classList.add('rule-draw'); });
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  var observed = revealables.concat([].slice.call(document.querySelectorAll('.rule-draw')));
+  function show(el){ el.classList.add('in'); if (io) io.unobserve(el); }
+  var io = null;
+  if ('IntersectionObserver' in window){
+    io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) show(e.target); });
+    }, {threshold:0, rootMargin:'0px 0px -70px 0px'});
+    observed.forEach(function(el){ io.observe(el); });
+  } else {
+    observed.forEach(show);
+  }
+  function sweep(){
+    observed.forEach(function(el){
+      if (el.classList.contains('in')) return;
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) show(el);
     });
-  }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
-  revealables.forEach(function(el){ io.observe(el); });
-  document.querySelectorAll('.rule-draw').forEach(function(r){ io.observe(r); });
+  }
+  sweep();
+  window.addEventListener('load', sweep);
+  setTimeout(sweep, 900);
+  window.addEventListener('scroll', function(){ requestAnimationFrame(sweep); }, {passive:true});
   var nav = document.querySelector('nav'), ticking = false;
   function onScroll(){
     if (ticking) return; ticking = true;
