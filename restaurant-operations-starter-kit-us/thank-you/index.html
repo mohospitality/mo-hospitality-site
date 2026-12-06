@@ -1,0 +1,135 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you &middot; Restaurant Operations Starter Kit, US Edition | MO Hospitality</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:400;font-display:swap;src:url('../../fonts/cinzel-400-normal-63551c.woff2') format('woff2');}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:600;font-display:swap;src:url('../../fonts/cinzel-600-normal-63551c.woff2') format('woff2');}
+@font-face{font-family:'Cinzel Decorative';font-style:normal;font-weight:400;font-display:swap;src:url('../../fonts/cinzel-decorative-400-normal-b57670.woff2') format('woff2');}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:300;font-display:swap;src:url('../../fonts/noto-sans-300-normal-811cef.woff2') format('woff2');}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:400;font-display:swap;src:url('../../fonts/noto-sans-400-normal-811cef.woff2') format('woff2');}
+:root{--cream:#F3EBDE;--cream2:#EADFCB;--card:#FBF6EC;--burgundy:#5B1F2B;--gold:#C09A52;--goldtxt:#8A6A2F;--muted:#6B4A50}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Noto Sans',sans-serif;font-weight:300;background:var(--cream);color:var(--burgundy);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:940px;margin:0 auto;padding:0 6vw}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 6vw;border-bottom:1px solid rgba(192,154,82,.45);background:var(--cream)}
+nav .brand{font-family:'Cinzel',serif;font-size:21px;letter-spacing:1px;line-height:1.1;text-decoration:none}
+nav .brand small{display:block;font-family:'Cinzel',serif;font-size:9px;letter-spacing:5px;color:var(--goldtxt);text-transform:uppercase;margin-top:3px}
+.btn{font-family:'Cinzel',serif;display:inline-block;padding:15px 28px;font-size:12px;letter-spacing:3px;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease}
+.b1{background:var(--burgundy);color:var(--cream)}
+.b2{background:transparent;border:1px solid var(--gold);color:var(--burgundy)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(91,31,43,.16)}
+header{padding:56px 0 40px;text-align:center}
+.eyebrow{font-family:'Cinzel',serif;font-size:10px;letter-spacing:5px;text-transform:uppercase;color:var(--goldtxt);margin-bottom:18px}
+h1{font-family:'Cinzel Decorative',serif;font-weight:400;font-size:42px;line-height:1.18}
+.lead{margin:16px auto 0;max-width:560px;color:var(--muted);font-size:18px}
+.rule{width:86px;height:2px;background:var(--gold);margin:28px auto 0}
+section{padding:36px 0}
+h2{font-family:'Cinzel Decorative',serif;font-weight:400;font-size:26px;margin-bottom:14px}
+.panel{background:var(--card);border:1px solid rgba(192,154,82,.55);padding:30px 30px}
+.panel p{color:var(--muted);font-size:16px}
+.panel p+p{margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.fact{border-top:1px solid rgba(192,154,82,.5);padding-top:12px}
+.fact .k{font-family:'Cinzel',serif;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--goldtxt)}
+.fact .v{font-size:15px;color:var(--burgundy);margin-top:4px}
+.dl{border-top:1px solid rgba(192,154,82,.45)}
+.dl .row{display:grid;grid-template-columns:34px 1fr auto auto;gap:14px;align-items:center;padding:14px 4px;border-bottom:1px solid rgba(192,154,82,.45)}
+.dl .n{font-family:'Cinzel',serif;font-size:12px;color:var(--goldtxt)}
+.dl .t{font-size:16px}
+.dl .mini{font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--gold);padding:8px 14px;text-decoration:none;color:var(--burgundy);white-space:nowrap;transition:background .2s ease,color .2s ease}
+.dl .mini:hover{background:var(--burgundy);color:var(--cream);border-color:var(--burgundy)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{position:relative;padding:0 0 18px 44px;color:var(--muted);font-size:16px}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:1px;font-family:'Cinzel',serif;font-size:13px;color:var(--goldtxt);border:1px solid var(--gold);width:26px;height:26px;display:flex;align-items:center;justify-content:center}
+.debit{margin-top:26px;padding-top:22px;border-top:1px solid rgba(192,154,82,.5);font-size:15px;color:var(--burgundy)}
+footer{background:var(--burgundy);color:var(--cream);padding:46px 6vw 36px;text-align:center;margin-top:34px}
+footer .serif{font-family:'Cinzel Decorative',serif;font-size:22px}
+footer .ident{margin-top:14px;font-size:14px;line-height:1.9;color:#EFE2CE}
+footer .ident a{color:#EFE2CE;text-decoration:none;border-bottom:1px solid rgba(239,226,206,.5)}
+footer .legal{margin-top:20px;font-family:'Cinzel',serif;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:#D9B87A}
+.ds24-slot{min-height:0}
+@media(max-width:760px){
+  nav{padding:13px 5vw}
+  nav .brand{font-size:17px}
+  nav .brand small{font-size:8px;letter-spacing:3px;white-space:nowrap}
+  nav .btn{padding:9px 14px;font-size:10px;letter-spacing:2px;white-space:nowrap}
+  h1{font-size:29px}
+  h2{font-size:21px}
+  .facts{grid-template-columns:1fr}
+  .dl .row{grid-template-columns:28px 1fr;row-gap:8px}
+  .dl .mini{grid-column:2}
+}
+</style>
+
+<nav>
+  <a class="brand" href="../../">Mo Hospitality<small>Hospitality Intelligence</small></a>
+  <a class="btn b2" style="padding:11px 20px" href="https://wa.me/201055235544">Contact us</a>
+</nav>
+
+<header><div class="wrap">
+  <div class="eyebrow">Order complete</div>
+  <h1>Thank you. Your kit is ready.</h1>
+  <p class="lead">Restaurant Operations Starter Kit, US Edition. Your download links are on this page.</p>
+  <div class="rule"></div>
+
+  <!-- ================================================================
+       DIGISTORE24 THANK YOU PAGE BADGE
+       Paste the thank-you-page badge HTML generated in the Digistore24
+       account here. Nothing is drawn or faked in its place.
+       ================================================================ -->
+  <div class="ds24-slot" id="digistore24-thankyou-page-badge"><!-- DIGISTORE24 THANK YOU PAGE BADGE GOES HERE --></div>
+</div></header>
+
+<section><div class="wrap">
+  <div class="panel">
+    <h2>What you have bought</h2>
+    <p>The Restaurant Operations Starter Kit, US Edition: seven ready-to-use templates covering the daily paperwork of an independent US restaurant.</p>
+    <div class="facts">
+      <div class="fact"><div class="k">Format</div><div class="v">One ZIP file, 14 files</div></div>
+      <div class="fact"><div class="k">Files</div><div class="v">7 editable Word / Excel, 7 print-ready PDFs</div></div>
+      <div class="fact"><div class="k">Paper</div><div class="v">US Letter, temperatures in &deg;F</div></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Download your files</h2>
+  <!-- ================================================================
+       DOWNLOAD LINKS
+       Each "Editable" and "PDF" button below is a placeholder. Replace
+       each href with the real file URL: the Digistore24 delivery links,
+       or our own delivery links once they exist.
+       ================================================================ -->
+  <div class="dl">
+    <div class="row"><span class="n">01</span><span class="t">Daily Opening Checklist</span><a class="mini" href="#" data-digistore24-download="01_Daily_Opening_Checklist.docx">Editable</a><a class="mini" href="#" data-digistore24-download="01_Daily_Opening_Checklist.pdf">PDF</a></div>
+    <div class="row"><span class="n">02</span><span class="t">Shift Handover Log</span><a class="mini" href="#" data-digistore24-download="02_Shift_Handover_Log.docx">Editable</a><a class="mini" href="#" data-digistore24-download="02_Shift_Handover_Log.pdf">PDF</a></div>
+    <div class="row"><span class="n">03</span><span class="t">Daily Closing Checklist</span><a class="mini" href="#" data-digistore24-download="03_Daily_Closing_Checklist.docx">Editable</a><a class="mini" href="#" data-digistore24-download="03_Daily_Closing_Checklist.pdf">PDF</a></div>
+    <div class="row"><span class="n">04</span><span class="t">Weekly Cleaning Schedule</span><a class="mini" href="#" data-digistore24-download="04_Weekly_Cleaning_Schedule.docx">Editable</a><a class="mini" href="#" data-digistore24-download="04_Weekly_Cleaning_Schedule.pdf">PDF</a></div>
+    <div class="row"><span class="n">05</span><span class="t">Food Safety Record Sheet</span><a class="mini" href="#" data-digistore24-download="05_Food_Safety_Record_Sheet.docx">Editable</a><a class="mini" href="#" data-digistore24-download="05_Food_Safety_Record_Sheet.pdf">PDF</a></div>
+    <div class="row"><span class="n">06</span><span class="t">Allergen Matrix</span><a class="mini" href="#" data-digistore24-download="06_Allergen_Matrix.docx">Editable</a><a class="mini" href="#" data-digistore24-download="06_Allergen_Matrix.pdf">PDF</a></div>
+    <div class="row"><span class="n">07</span><span class="t">Inventory Count and Order Sheet</span><a class="mini" href="#" data-digistore24-download="07_Inventory_Count_and_Order_Sheet.xlsx">Editable</a><a class="mini" href="#" data-digistore24-download="07_Inventory_Count_and_Order_Sheet.pdf">PDF</a></div>
+  </div>
+  <p style="margin-top:18px;font-size:15px;color:var(--muted)">Save the files to your computer before you start editing. The Word and Excel files are yours to adapt for your own restaurant.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Next steps</h2>
+  <ol class="steps">
+    <li>Download the ZIP and keep a copy somewhere you will find it again, such as your restaurant's shared drive.</li>
+    <li>Open the editable file for the checklist you want to start with and put your own stations, dishes and names into it.</li>
+    <li>Print the PDF for the kitchen wall, or open it on a tablet and have the shift manager initial each line.</li>
+  </ol>
+  <p style="margin-top:6px;font-size:15px;color:var(--muted)">Questions about the files, or about a refund within 60 days of your order: message us on <a href="https://wa.me/201055235544">WhatsApp +20 105 523 5544</a>.</p>
+  <div class="debit">The debiting is performed by Digistore24.</div>
+</div></section>
+
+<footer>
+  <div class="serif">Hospitality, considered.</div>
+  <div class="ident">
+    MO Hospitality &middot; El Gouna, Egypt<br>
+    <a href="https://wa.me/201055235544">WhatsApp +20 105 523 5544</a>
+  </div>
+  <div class="legal">MO Hospitality &middot; Restaurant Operations Starter Kit, US Edition</div>
+</footer>
+</html>
