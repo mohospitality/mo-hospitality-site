@@ -169,4 +169,60 @@ footer{padding:60px 6vw;text-align:center;border-top:1px solid rgba(192,154,82,.
 <div class="panel"><img src="p2_marina.jpg" alt="El Gouna marina at dusk" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%"></div></div></div></section>
 <section class="threefree"><h2>Three reviews, free.</h2><div class="rule"></div><p>Send us three of your public reviews and we come back with what each one is really saying, the reply we would post, and the tone that fits your venue. No charge, no strings.</p></section>
 <section class="mini"><div class="lab">Mini Audit</div><h2>Start with a Mini Audit</h2><p>A short review of your public guest reviews and online presence, with practical observations on what to improve first.</p><a class="btn b1" href="https://wa.me/201055235544">Request a Mini Audit</a></section>
-<footer id="contact"><div class="serif">Hospitality, considered.</div><span class="wa">WhatsApp 01055235544</span><small>MO_Hospitality &middot; Hospitality Intelligence &middot; El Gouna, Egypt</small></footer></html>
+<footer id="contact"><div class="serif">Hospitality, considered.</div><span class="wa">WhatsApp 01055235544</span><small>MO_Hospitality &middot; Hospitality Intelligence &middot; El Gouna, Egypt</small></footer>
+<style id="fx">
+/* ---- restrained motion layer: same palette, same type, no layout change ---- */
+nav{position:sticky;top:0;background:#F3EBDE;transition:padding .35s ease,box-shadow .35s ease;will-change:padding}
+nav.scrolled{padding:10px 6vw;box-shadow:0 1px 0 rgba(192,154,82,.45),0 8px 20px rgba(91,31,43,.06)}
+nav .brand{transition:font-size .35s ease}
+nav.scrolled .brand{font-size:19px}
+section{scroll-margin-top:92px}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
+.reveal.in{opacity:1;transform:none}
+.rule-draw{transform:scaleX(0);transform-origin:center;transition:transform .85s cubic-bezier(.22,.61,.36,1) .1s}
+.rule-draw.in{transform:scaleX(1)}
+.card,.gprod{transition:transform .3s ease,box-shadow .3s ease}
+.card:hover,.gprod:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(91,31,43,.12)}
+.card:hover .ic,.gprod:hover .ic{transform:translateY(-1px)}
+.ic{transition:transform .3s ease}
+.hero .bgimg{will-change:transform;animation:heroZoom 26s ease-in-out infinite alternate}
+@keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.06)}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal,.rule-draw,.card,.gprod,.ic,nav,.brand,.hero .bgimg{transition:none!important;animation:none!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .rule-draw{transform:none!important}
+  .card:hover,.gprod:hover{transform:none;box-shadow:none}
+}
+</style>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+  var targets = document.querySelectorAll('section, footer');
+  var revealables = [];
+  targets.forEach(function(el){
+    if (el.tagName === 'SECTION' && el.classList.contains('hero')) return;
+    el.classList.add('reveal'); revealables.push(el);
+  });
+  document.querySelectorAll('.rule, .ar-rule').forEach(function(r){ r.classList.add('rule-draw'); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+  revealables.forEach(function(el){ io.observe(el); });
+  document.querySelectorAll('.rule-draw').forEach(function(r){ io.observe(r); });
+  var nav = document.querySelector('nav'), ticking = false;
+  function onScroll(){
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function(){
+      if (window.scrollY > 24) nav.classList.add('scrolled'); else nav.classList.remove('scrolled');
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+</script>
+</html>
