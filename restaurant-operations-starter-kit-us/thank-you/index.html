@@ -19,6 +19,8 @@ nav .brand small{display:block;font-family:'Cinzel',serif;font-size:9px;letter-s
 .b1{background:var(--burgundy);color:var(--cream)}
 .b2{background:transparent;border:1px solid var(--gold);color:var(--burgundy)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(91,31,43,.16)}
+.lbl-short{display:none}
+.lbl-long{display:inline}
 header{padding:56px 0 40px;text-align:center}
 .eyebrow{font-family:'Cinzel',serif;font-size:10px;letter-spacing:5px;text-transform:uppercase;color:var(--goldtxt);margin-bottom:18px}
 h1{font-family:'Cinzel Decorative',serif;font-weight:400;font-size:42px;line-height:1.18}
@@ -60,11 +62,19 @@ footer .legal{margin-top:20px;font-family:'Cinzel',serif;font-size:9px;letter-sp
   .dl .row{grid-template-columns:28px 1fr;row-gap:8px}
   .dl .mini{grid-column:2}
 }
+@media(max-width:430px){
+  nav{padding:12px 4vw}
+  nav .brand{font-size:15px}
+  nav .brand small{font-size:7px;letter-spacing:2px}
+  nav .btn{padding:9px 12px;font-size:10px;letter-spacing:1.5px}
+  .lbl-long{display:none}
+  .lbl-short{display:inline}
+}
 </style>
 
 <nav>
   <a class="brand" href="../../">Mo Hospitality<small>Hospitality Intelligence</small></a>
-  <a class="btn b2" style="padding:11px 20px" href="https://wa.me/201055235544">Contact us</a>
+  <a class="btn b2" style="padding:11px 20px" href="https://wa.me/201055235544"><span class="lbl-long">Contact us</span><span class="lbl-short">Contact</span></a>
 </nav>
 
 <header><div class="wrap">
