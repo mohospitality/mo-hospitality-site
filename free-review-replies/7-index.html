@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><link rel="canonical" href="https://mo-hospitality.pages.dev/free-review-replies/"><script>(function(){var h=location.hostname;if(h==='mohospitality.dpdns.org'||h.slice(-11)==='.dpdns.org'){location.replace('https://mo-hospitality.pages.dev'+location.pathname+location.search+location.hash);}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Google Review Reply Tool | Mo Hospitality</title>
+<meta name="description" content="Free tool من Mo Hospitality: الصق ريفيو جوجل واحصل على ٣ ردود جاهزة بنبرات مختلفة، بالعربي أو الإنجليزي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;600&family=Noto+Serif+Display:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A1220; --navy2:#0E1A30; --gold:#C8A96A; --gl:#E6D3A3; --ivory:#F3EDE0;
+  --ink:#0A1220; --muted:#4a4a4a; --line:#d9c9a2; --card:#fbf8f1;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Noto Sans',sans-serif;font-weight:300;background:var(--navy);color:var(--ivory);line-height:1.65}
+.serif{font-family:'Noto Serif Display',serif}
+a{color:inherit}
+
+/* header: same bar as mo-hospitality.pages.dev */
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 6vw;border-bottom:1px solid rgba(200,169,106,.25);flex-wrap:wrap}
+nav .brand{font-family:'Noto Serif Display',serif;font-size:22px;letter-spacing:1px;color:var(--gl);text-decoration:none}
+nav .brand small{display:block;font-family:'Noto Sans',sans-serif;font-size:9px;letter-spacing:5px;color:var(--gold);text-transform:uppercase}
+nav .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.tag{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);border:1px solid rgba(200,169,106,.5);padding:7px 12px}
+.btn{display:inline-block;padding:15px 30px;font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:400;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.b1{background:linear-gradient(90deg,#E6D3A3,#B79556);color:#0A1220}
+.b2{border:1px solid var(--gold);color:var(--gl);background:transparent}
+.btn-nav{padding:11px 20px;font-size:11px;letter-spacing:2px}
+
+/* hero */
+header.hero{padding:64px 6vw 54px;position:relative;overflow:hidden;background:
+  radial-gradient(900px 380px at 88% -10%, rgba(200,169,106,.16), transparent 60%),
+  radial-gradient(700px 320px at 8% 0%, rgba(200,169,106,.08), transparent 65%), var(--navy)}
+.hero .inner{max-width:960px}
+.eyebrow{font-size:11px;letter-spacing:6px;color:var(--gold);text-transform:uppercase;margin-bottom:18px}
+.hero h1{font-family:'Noto Serif Display',serif;font-weight:400;font-size:clamp(30px,5vw,52px);line-height:1.15}
+.hero h1 em{color:var(--gl);font-style:normal}
+.hero p{margin-top:18px;font-size:17px;max-width:620px;color:#d8d2c4}
+
+/* tool on ivory, like the services section of the site */
+.tool{background:var(--ivory);color:var(--ink);padding:56px 6vw 64px}
+.tool .inner{max-width:820px;margin:0 auto}
+.lab{font-size:11px;letter-spacing:6px;color:#8A7138;text-transform:uppercase}
+.tool h2{font-family:'Noto Serif Display',serif;font-weight:400;font-size:clamp(24px,3.4vw,34px);margin:10px 0 26px;color:var(--ink)}
+.field{margin-bottom:22px}
+.field label{display:block;font-size:13px;letter-spacing:1px;color:#6b6357;margin-bottom:8px}
+textarea,input[type=text]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);padding:14px 16px;border-radius:2px;min-height:48px}
+textarea{min-height:150px;resize:vertical;line-height:1.7}
+textarea:focus,input:focus,.star:focus-visible,.seg button:focus-visible,.btn:focus-visible{outline:2px solid #B79556;outline-offset:2px}
+textarea::placeholder,input::placeholder{color:#9a9284}
+.row{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end;justify-content:space-between}
+.stars{display:flex;align-items:center;gap:2px}
+.star{background:none;border:0;font-size:30px;line-height:1;color:#d8cfbc;cursor:pointer;padding:4px;min-width:46px;min-height:46px}
+.star.on{color:#B79556}
+.stars .val{font-size:13px;color:#6b6357;margin-inline-start:10px}
+.seg{display:inline-flex;border:1px solid var(--line);background:#fff}
+.seg button{border:0;background:transparent;font:inherit;font-size:14px;color:var(--ink);padding:12px 26px;min-height:48px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--navy);color:var(--ivory)}
+.go{margin-top:8px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.hint{font-size:13px;color:#7c7365}
+.out{margin-top:38px}
+.out h3{font-family:'Noto Serif Display',serif;font-weight:400;font-size:24px;margin-bottom:6px}
+.out .note{font-size:13px;color:#6b6357;margin-bottom:16px}
+.reply{background:#fff;border:1px solid var(--line);padding:20px 22px;margin-bottom:14px}
+.reply .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.reply .tone{font-weight:600;font-size:14px;letter-spacing:1px;color:#8A7138;text-transform:uppercase}
+.reply .len{font-size:12px;color:#9a9284}
+.reply p{font-size:16px;line-height:1.8;color:#20262f;margin-bottom:14px;white-space:pre-wrap}
+.copy{border:1px solid var(--line);background:#fdfbf6;color:var(--ink);font:inherit;font-size:13px;padding:9px 16px;min-height:40px;cursor:pointer}
+.copy:hover{background:#f4ecdd}
+.empty{font-size:14px;color:#7c7365;border:1px dashed var(--line);padding:22px;text-align:center;background:#fdfbf6}
+
+/* one line for the paid service */
+.promo{background:var(--navy);padding:44px 6vw;text-align:center}
+.promo p{max-width:760px;margin:0 auto 18px;font-size:17px;color:#d8d2c4}
+.promo strong{color:var(--gl);font-weight:400}
+footer{padding:26px 6vw;border-top:1px solid rgba(200,169,106,.25);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#a9a294}
+footer .serif{font-family:'Noto Serif Display',serif;color:var(--gl);font-size:15px}
+@media(max-width:640px){
+  .tool{padding:38px 5vw 46px}
+  header.hero{padding:44px 5vw 40px}
+  .row{gap:16px}
+  .reply{padding:16px}
+  nav{padding:14px 5vw}
+  footer{padding:22px 5vw}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="brand" href="https://mo-hospitality.pages.dev">Mo Hospitality<small>Hospitality Intelligence</small></a>
+  <div class="right">
+    <span class="tag">Free tool</span>
+    <a class="btn b1 btn-nav" href="https://wa.me/201055235544">Request a mini audit</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="inner">
+    <div class="eyebrow">A free tool from Mo Hospitality</div>
+    <h1>Ready-to-post replies to <em>Google reviews</em></h1>
+    <p>Paste a Google review, pick the star rating and the reply language, and get three ready-to-post replies in different tones. Everything runs in your browser: no signup, no API, and nothing you paste leaves your device.</p>
+<div style="max-width:860px;margin:0 auto 34px;padding:26px 28px;border:1px solid rgba(201,162,75,.35);border-radius:14px;background:#101a2b;direction:ltr;text-align:left">
+  <h2 style="font-family:Georgia,'Times New Roman',serif;color:#d8b46a;font-size:22px;line-height:1.3;margin:0 0 14px;font-weight:400">What this free tool does</h2>
+  <ul style="margin:0;padding-left:20px;color:#e9e2d4;font-size:16px;line-height:1.65">
+    <li>You paste the Google review you want to answer.</li>
+    <li>You pick the star rating and the language you want the reply in.</li>
+    <li>You get three replies back, each in a different tone: formal, friendly, and apologetic (or humble for a good review).</li>
+    <li>You copy the one you like and post it yourself. Nothing is sent anywhere.</li>
+  </ul>
+  <p style="margin:16px 0 0;color:#d8b46a;font-size:16px;line-height:1.6">It is free. No signup, no card, and nothing you paste leaves your browser.</p>
+</div>
+
+  </div>
+</header>
+
+<section class="tool">
+  <div class="inner">
+    <div class="lab">The tool</div>
+    <h2>Try it on a real review</h2>
+
+    <div class="field">
+      <label for="review">Paste the review text</label>
+      <textarea id="review" dir="auto" placeholder="مثال: The food was good but we waited 40 minutes for the shisha."></textarea>
+    </div>
+
+    <div class="field">
+      <label for="place">Restaurant name (optional)</label>
+      <input id="place" type="text" dir="auto" placeholder="مثال: San Siro">
+    </div>
+
+    <div class="row">
+      <div>
+        <label id="starsLabel">How many stars?</label>
+        <div class="stars" role="radiogroup" aria-labelledby="starsLabel" id="stars"></div>
+      </div>
+      <div>
+        <label id="langLabel">Reply language</label>
+        <div class="seg" role="group" aria-labelledby="langLabel">
+          <button type="button" id="langAr" aria-pressed="true">العربية</button>
+          <button type="button" id="langEn" aria-pressed="false">English</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="go">
+      <button type="button" class="btn b1" id="generate">Generate the 3 replies</button>
+      <span class="hint" id="hint">Paste the review first.</span>
+    </div>
+
+    <div class="out" id="out" hidden>
+      <h3>Replies ready to post</h3>
+      <div class="note" id="outNote"></div>
+      <div id="replies"></div>
+    </div>
+  </div>
+</section>
+
+<section class="promo">
+  <p>This tool writes from templates. If you want a person to read the last three months of your reviews and write <strong>human replies to complaints</strong> and prepare ten ready replies, that is a Mo Hospitality service.</p>
+  <a class="btn b2" href="https://wa.me/201055235544">Learn more on WhatsApp</a>
+</section>
+
+<footer>
+  <span class="serif">Hospitality, considered.</span>
+  <small>MO_Hospitality · Hospitality Intelligence · El Gouna, Egypt</small>
+</footer>
+
+<script>
+(function () {
+  var DISHES = [
+    { keys: ['fish soup'], en: 'the fish soup', ar: 'شوربة السمك' },
+    { keys: ['pizza'], en: 'the pizza', ar: 'البيتزا' },
+    { keys: ['pasta'], en: 'the pasta', ar: 'الباستا' },
+    { keys: ['burger'], en: 'the burger', ar: 'البرجر' },
+    { keys: ['steak'], en: 'the steak', ar: 'الستيك' },
+    { keys: ['hummus'], en: 'the hummus', ar: 'الحمص' },
+    { keys: ['sandwich', 'sandwiches'], en: 'the sandwiches', ar: 'الساندويتشات' },
+    { keys: ['chicken'], en: 'the chicken', ar: 'الفراخ' },
+    { keys: ['salad'], en: 'the salad', ar: 'السلطة' },
+    { keys: ['cheesecake'], en: 'the cheesecake', ar: 'التشيز كيك' },
+    { keys: ['crepe'], en: 'the crepe', ar: 'الكريب' },
+    { keys: ['ice cream'], en: 'the ice cream', ar: 'الآيس كريم' },
+    { keys: ['seafood'], en: 'the seafood', ar: 'السيفود' },
+    { keys: ['soup'], en: 'the soup', ar: 'الشوربة' },
+    { keys: ['cocktail', 'cocktails'], en: 'the cocktails', ar: 'الكوكتيلات' },
+    { keys: ['mojito'], en: 'the mojito', ar: 'الموهيتو' },
+    { keys: ['juice'], en: 'the juice', ar: 'العصير' },
+    { keys: ['coffee', 'nescafe'], en: 'the coffee', ar: 'القهوة' },
+    { keys: ['shisha', 'hookah'], en: 'the shisha', ar: 'الشيشة' },
+    { keys: ['بيتزا'], en: 'the pizza', ar: 'البيتزا' },
+    { keys: ['باستا', 'مكرونة'], en: 'the pasta', ar: 'الباستا' },
+    { keys: ['برجر'], en: 'the burger', ar: 'البرجر' },
+    { keys: ['ستيك'], en: 'the steak', ar: 'الستيك' },
+    { keys: ['شوربة'], en: 'the soup', ar: 'الشوربة' },
+    { keys: ['حمص'], en: 'the hummus', ar: 'الحمص' },
+    { keys: ['فراخ'], en: 'the chicken', ar: 'الفراخ' },
+    { keys: ['ساندويتش'], en: 'the sandwiches', ar: 'الساندويتشات' },
+    { keys: ['سلطة'], en: 'the salad', ar: 'السلطة' },
+    { keys: ['تشيز كيك'], en: 'the cheesecake', ar: 'التشيز كيك' },
+    { keys: ['كريب'], en: 'the crepe', ar: 'الكريب' },
+    { keys: ['شيشة', 'شيشه', 'أرجيلة'], en: 'the shisha', ar: 'الشيشة' },
+    { keys: ['كوكتيل'], en: 'the cocktails', ar: 'الكوكتيلات' },
+    { keys: ['عصير'], en: 'the juice', ar: 'العصير' },
+    { keys: ['قهوة'], en: 'the coffee', ar: 'القهوة' }
+  ];
+
+  var THEMES = [
+    { keys: ['reservation', 'reservations', 'reserved', 'booking'], en: 'the reservation', ar: 'الحجز' },
+    { keys: ['waiting', 'waited', 'wait', 'slow', 'took long'], en: 'the waiting time', ar: 'وقت الانتظار' },
+    { keys: ['rude', 'attitude', 'disrespect', 'unprofessional', 'احترام', 'اهانة', 'مسؤول', 'مسؤل'], en: 'the way you were treated', ar: 'المعاملة' },
+    { keys: ['service', 'staff', 'waiter', 'waitress', 'attentive'], en: 'the service', ar: 'الخدمة' },
+    { keys: ['shisha', 'hookah'], en: 'the shisha', ar: 'الشيشة' },
+    { keys: ['price', 'prices', 'expensive', 'overpriced', 'bill'], en: 'the value', ar: 'الأسعار' },
+    { keys: ['cold', 'tasteless', 'chewy', 'mediocre', 'bland', 'raw', 'undercooked', 'overcooked'], en: 'the food', ar: 'الأكل' },
+    { keys: ['food', 'meal', 'dish', 'taste', 'delicious', 'tasty', 'cook', 'chef', 'kitchen'], en: 'the food', ar: 'الأكل' },
+    { keys: ['drinks', 'drink', 'cocktail', 'juice', 'beer', 'coffee'], en: 'the drinks', ar: 'المشروبات' },
+    { keys: ['dessert', 'desserts', 'sweet'], en: 'the desserts', ar: 'الحلويات' },
+    { keys: ['clean', 'dirty', 'hygiene'], en: 'the cleanliness', ar: 'النظافة' },
+    { keys: ['delivery'], en: 'the delivery', ar: 'التوصيل' },
+    { keys: ['match', 'football', 'screens', 'sound', 'world cup'], en: 'the sound during the match', ar: 'الصوت وقت الماتش' },
+    { keys: ['atmosphere', 'ambience', 'ambiance', 'vibe', 'music', 'terrace', 'view'], en: 'the atmosphere', ar: 'الجو العام' },
+    { keys: ['حجز', 'طاولة'], en: 'the reservation', ar: 'الحجز' },
+    { keys: ['انتظار', 'اتأخر', 'بطيء'], en: 'the waiting time', ar: 'وقت الانتظار' },
+    { keys: ['خدمة', 'خدمات', 'ويتر', 'موظف', 'موظفين'], en: 'the service', ar: 'الخدمة' },
+    { keys: ['شيشة', 'شيشه', 'أرجيلة'], en: 'the shisha', ar: 'الشيشة' },
+    { keys: ['سعر', 'أسعار', 'غالي', 'فاتورة'], en: 'the value', ar: 'الأسعار' },
+    { keys: ['أكل', 'طعام', 'طعم', 'لذيذ'], en: 'the food', ar: 'الأكل' },
+    { keys: ['نظافة', 'نضافة', 'قذر'], en: 'the cleanliness', ar: 'النظافة' },
+    { keys: ['ماتش', 'مباراة', 'صوت'], en: 'the sound during the match', ar: 'الصوت وقت الماتش' },
+    { keys: ['جو', 'أجواء', 'موسيقى', 'تراس'], en: 'the atmosphere', ar: 'الجو العام' },
+    { keys: ['توصيل', 'دليفري'], en: 'the delivery', ar: 'التوصيل' }
+  ];
+
+  function toAr(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }); }
+
+  function normalise(text) { return text.toLowerCase().replace(/\s+/g, ' ').trim(); }
+  function arabicTokens(text) { return text.split(/[^\u0600-\u06FF]+/).filter(Boolean); }
+
+  function stemArabic(word) {
+    var bare = word.replace(/[\u0623\u0625\u0622]/g, '\u0627').replace(/^\u0627\u0644/, '');
+    return bare.replace(/(\u0627\u062a|\u064a\u0646|\u0648\u0646|\u0647\u0627|\u0647\u0645|\u0629|\u0647)$/, '');
+  }
+
+  function matches(text, tokens, key) {
+    var needle = key.trim();
+    if (!needle) return false;
+    if (/[a-z]/.test(needle)) {
+      var escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp('(^|[^a-z])' + escaped + '([^a-z]|$)').test(text);
+    }
+    var stem = stemArabic(needle);
+    for (var i = 0; i < tokens.length; i++) { if (stemArabic(tokens[i]) === stem) return true; }
+    return false;
+  }
+
+  function position(text, tokens, entry) {
+    var spots = [];
+    for (var i = 0; i < entry.keys.length; i++) {
+      var key = entry.keys[i];
+      if (!matches(text, tokens, key)) continue;
+      var idx = /[a-z]/.test(key.trim()) ? text.indexOf(key.trim().toLowerCase()) : text.indexOf(key.trim());
+      if (idx >= 0) spots.push(idx);
+    }
+    return spots.length ? Math.min.apply(null, spots) : Number.MAX_SAFE_INTEGER;
+  }
+
+  function found(text, tokens, list) {
+    var hits = list.filter(function (entry) {
+      return entry.keys.some(function (key) { return matches(text, tokens, key); });
+    });
+    return hits.filter(function (entry) {
+      return !hits.some(function (other) {
+        if (other === entry) return false;
+        return other.keys.some(function (otherKey) {
+          return entry.keys.some(function (key) {
+            return otherKey.length > key.length && otherKey.indexOf(key) !== -1 && matches(text, tokens, otherKey);
+          });
+        });
+      });
+    });
+  }
+
+  function joinList(items, lang) {
+    var clean = items.filter(Boolean);
+    if (!clean.length) return '';
+    if (clean.length === 1) return clean[0];
+    if (clean.length === 2) return lang === 'ar' ? clean[0] + ' و' + clean[1] : clean[0] + ' and ' + clean[1];
+    var head = clean.slice(0, -1).join(lang === 'ar' ? '، ' : ', ');
+    return lang === 'ar' ? head + ' و' + clean[clean.length - 1] : head + ' and ' + clean[clean.length - 1];
+  }
+
+  function staffName(raw) {
+    var latin = raw.match(/(?:thanks? to|served by|waiter|waitress|bartender|chef)\s+([A-Z][a-zA-Z]{2,})/);
+    if (latin) return latin[1];
+    var arabic = raw.match(/(?:الأستاذ|الشيف|الويتر|الكابتن)\s+([\u0600-\u06FF]{3,})/);
+    if (arabic) return arabic[1];
+    return '';
+  }
+
+  function detectLang(text) {
+    var arabic = (text.match(/[\u0600-\u06FF]/g) || []).length;
+    var latin = (text.match(/[a-zA-Z]/g) || []).length;
+    return arabic > latin ? 'ar' : 'en';
+  }
+
+  function generate(raw, rating, lang, restaurant) {
+    var text = normalise(raw);
+    var tokens = arabicTokens(text);
+    var dishes = found(text, tokens, DISHES).sort(function (a, b) { return position(text, tokens, a) - position(text, tokens, b); });
+    var themes = found(text, tokens, THEMES).sort(function (a, b) { return position(text, tokens, a) - position(text, tokens, b); });
+    var name = staffName(raw);
+    var place = (restaurant || '').trim() || (lang === 'ar' ? 'مطعمنا' : 'our restaurant');
+
+    var dishNames = dishes.slice(0, 2).map(function (d) { return d[lang]; });
+    var otherThemes = themes.filter(function (t) { return t.en !== 'the food' || !dishNames.length; });
+    var highlight = joinList(dishNames.concat(otherThemes.slice(0, dishNames.length ? 1 : 2).map(function (t) { return t[lang]; })), lang);
+    var issue = dishNames.length
+      ? joinList(dishNames.concat(otherThemes.slice(0, 1).map(function (t) { return t[lang]; })), lang)
+      : (joinList(themes.slice(0, 2).map(function (t) { return t[lang]; }), lang) || (lang === 'ar' ? 'التجربة' : 'the experience'));
+
+    var thanks = lang === 'ar' ? (name ? '، وهنوصّل شكرك لـ' + name : '') : (name ? ', and we\'ll pass your thanks to ' + name : '');
+    var tellTeam = lang === 'ar' ? (name ? ' وهنقول لـ' + name + ' كلامك' : '') : (name ? ' and we\'ll tell ' + name + ' you said so' : '');
+    var about = highlight ? (lang === 'ar' ? '، وخصوصًا ' + highlight : ', especially ' + highlight) : '';
+    var aboutSoft = highlight ? (lang === 'ar' ? '، وخصوصًا عن ' + highlight : ', especially about ' + highlight) : '';
+
+    if (rating >= 4) {
+      return lang === 'ar' ? [
+        { label: 'رسمي', text: 'شكرًا لوقتك وتقييمك. يسعدنا إن الزيارة عجبتك' + about + thanks + '. كلامك مهم لكل الفريق، ونتشرف بزيارتك تاني في ' + place + '.' },
+        { label: 'ودود', text: 'شكرًا جدًا! فرحنا إن الزيارة عجبتك' + about + tellTeam + ' 🙏 مستنيينك تاني قريب في ' + place + '.' },
+        { label: 'متواضع', text: 'شكرًا على كلامك الحلو' + aboutSoft + '. لو فيه حاجة نقدر نعملها أحسن في زيارتك الجاية، قولنا عليها. إحنا بنسمع دايمًا.' }
+      ] : [
+        { label: 'Formal', text: 'Thank you for taking the time to review us. We are glad you enjoyed your visit' + about + thanks + '. Your words mean a lot to the team, and we look forward to welcoming you back at ' + place + '.' },
+        { label: 'Friendly', text: 'Thank you so much! We\'re really happy you enjoyed your visit' + about + tellTeam + '. Come back and see us soon at ' + place + '.' },
+        { label: 'Humble', text: 'Thank you for the kind words' + aboutSoft + '. If there is anything we could do to make your next visit even better, tell us. We would love to hear it.' }
+      ];
+    }
+
+    if (rating === 3) {
+      return lang === 'ar' ? [
+        { label: 'رسمي', text: 'شكرًا على ملاحظاتك الصريحة. جزء من الزيارة مكتبش على قد اللي بنتمناه، وخصوصًا ' + issue + '، وإحنا آسفين على ده. ملاحظتك وصلت للفريق، ونتمنى زيارتك الجاية تكون أحسن في ' + place + '.' },
+        { label: 'ودود', text: 'شكرًا إنك قلتلنا بصراحة. آسفين إن الزيارة مكتبتش صح، وخصوصًا ' + issue + '. خدنا ملاحظتك للفريق، ونفسنا نحاول تاني ونعملها أحسن في زيارتك الجاية.' },
+        { label: 'اعتذاري', text: 'إحنا آسفين إن الزيارة كانت نصها اللي بتتمناه، وخصوصًا ' + issue + '. قولنا إيه كان هيخليها أحسن، وهنعمل اللي نقدر عليه في زيارتك الجاية في ' + place + '.' }
+      ] : [
+        { label: 'Formal', text: 'Thank you for the honest feedback. Parts of the visit clearly fell short of what we aim for, especially with ' + issue + ', and we are sorry for that. Your note has been shared with the team, and we would like your next visit to ' + place + ' to be a better one.' },
+        { label: 'Friendly', text: 'Thank you for being straight with us. Sorry we got ' + issue + ' wrong. We\'ve taken your note to the team, and we\'d love another go at getting it right for you.' },
+        { label: 'Apologetic', text: 'We are sorry the visit was only part of what you hoped for, especially with ' + issue + '. Tell us what would have made it better, and we will do our best on your next visit to ' + place + '.' }
+      ];
+    }
+
+    return lang === 'ar' ? [
+      { label: 'رسمي', text: 'شكرًا إنك شاركتنا تجربتك. إحنا آسفين إن الزيارة مكتبتش اللي بنتمناه، وخصوصًا ' + issue + '. ملاحظتك وصلت للفريق، ونتمنى نلاقي فرصة نصلّحها. تقدر تتواصل معانا مباشرة عشان نهتم بزيارتك الجاية في ' + place + '.' },
+      { label: 'ودود', text: 'شكرًا إنك قلتلنا، وآسفين إن الزيارة مكتبتش معاك، وخصوصًا ' + issue + '. دي مش التجربة اللي عايزينك تعيشها. خدنا ملاحظتك للفريق، ونفسنا نلاقي فرصة نصلّحها. تعالى تاني وخلينا نوريك زيارة أحسن.' },
+      { label: 'اعتذاري', text: 'إحنا آسفين عن ' + issue + '. حقك إنك تتوقع أحسن مننا، والموضوع اترفع للفريق عشان ميتكررش. نفسنا نعوّضهالك: كلّمنا مباشرة ونحنا هنهتم بزيارتك الجاية في ' + place + '.' }
+    ] : [
+      { label: 'Formal', text: 'Thank you for sharing your experience. We are sorry your visit did not meet the standard we aim for, especially with ' + issue + '. Your note has been shared with the team, and we would like the chance to put it right. Please contact us directly so we can look after your next visit to ' + place + '.' },
+      { label: 'Friendly', text: 'Thank you for telling us, and sorry we let you down, especially with ' + issue + '. That is not the experience we want you to have. We have taken your note to the team and we would love the chance to make it right. Come back and let us show you a better visit.' },
+      { label: 'Apologetic', text: 'We are sorry about ' + issue + '. You are right to expect better from us, and we have raised it with the team so it does not happen again. We would like to make it up to you: please get in touch with us directly and we will take care of your next visit to ' + place + '.' }
+    ];
+  }
+
+  var state = { rating: 5, lang: 'ar' };
+
+  var reviewEl = document.getElementById('review');
+  var placeEl = document.getElementById('place');
+  var starsEl = document.getElementById('stars');
+  var outEl = document.getElementById('out');
+  var outNote = document.getElementById('outNote');
+  var repliesEl = document.getElementById('replies');
+  var hintEl = document.getElementById('hint');
+  var langAr = document.getElementById('langAr');
+  var langEn = document.getElementById('langEn');
+
+  for (var i = 1; i <= 5; i++) {
+    (function (value) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'star';
+      b.textContent = '★';
+      b.setAttribute('role', 'radio');
+      b.setAttribute('aria-label', toAr(value) + ' من ٥');
+      b.addEventListener('click', function () { state.rating = value; paintStars(); hideOut(); });
+      starsEl.appendChild(b);
+    })(i);
+  }
+  var valEl = document.createElement('span');
+  valEl.className = 'val';
+  starsEl.appendChild(valEl);
+
+  function paintStars() {
+    var buttons = starsEl.querySelectorAll('.star');
+    for (var j = 0; j < buttons.length; j++) {
+      var on = j < state.rating;
+      buttons[j].classList.toggle('on', on);
+      buttons[j].setAttribute('aria-checked', String(j + 1 === state.rating));
+    }
+    valEl.textContent = toAr(state.rating) + ' من ٥';
+  }
+
+  function paintLang() {
+    langAr.setAttribute('aria-pressed', String(state.lang === 'ar'));
+    langEn.setAttribute('aria-pressed', String(state.lang === 'en'));
+  }
+
+  function hideOut() { outEl.hidden = true; repliesEl.innerHTML = ''; }
+
+  function copyText(text, button) {
+    var done = function () { button.textContent = 'تم النسخ'; setTimeout(function () { button.textContent = 'انسخ الرد'; }, 1800); };
+    var fail = function () { button.textContent = 'النسخ محتاج تحديد يدوي'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () {
+        try {
+          var area = document.createElement('textarea');
+          area.value = text; document.body.appendChild(area); area.select();
+          document.execCommand('copy'); document.body.removeChild(area); done();
+        } catch (e) { fail(); }
+      });
+    } else {
+      try {
+        var area2 = document.createElement('textarea');
+        area2.value = text; document.body.appendChild(area2); area2.select();
+        document.execCommand('copy'); document.body.removeChild(area2); done();
+      } catch (e) { fail(); }
+    }
+  }
+
+  function render() {
+    var raw = reviewEl.value.trim();
+    if (!raw) {
+      hintEl.textContent = 'Paste the review first.';
+      hideOut();
+      return;
+    }
+    hintEl.textContent = '';
+    var replies = generate(raw, state.rating, state.lang, placeEl.value);
+    repliesEl.innerHTML = '';
+    replies.forEach(function (reply) {
+      var card = document.createElement('div');
+      card.className = 'reply';
+
+      var top = document.createElement('div');
+      top.className = 'top';
+      var tone = document.createElement('span');
+      tone.className = 'tone';
+      tone.textContent = reply.label;
+      var len = document.createElement('span');
+      len.className = 'len';
+      len.textContent = toAr(reply.text.length) + ' حرف';
+      top.appendChild(tone); top.appendChild(len);
+
+      var p = document.createElement('p');
+      p.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
+      p.textContent = reply.text;
+
+      var copy = document.createElement('button');
+      copy.type = 'button';
+      copy.className = 'copy';
+      copy.textContent = 'انسخ الرد';
+      copy.addEventListener('click', function () { copyText(reply.text, copy); });
+
+      card.appendChild(top); card.appendChild(p); card.appendChild(copy);
+      repliesEl.appendChild(card);
+    });
+    outNote.textContent = state.rating >= 4
+      ? 'الريفيو إيجابي، فالنبرة التالتة متواضعة بدل اعتذاري.'
+      : 'راجع الرد قبل النشر، وعدّل أي تفصيلة خاصة بمطعمك.';
+    outEl.hidden = false;
+  }
+
+  document.getElementById('generate').addEventListener('click', render);
+  langAr.addEventListener('click', function () { state.lang = 'ar'; paintLang(); hideOut(); });
+  langEn.addEventListener('click', function () { state.lang = 'en'; paintLang(); hideOut(); });
+  reviewEl.addEventListener('input', function () {
+    if (!reviewEl.value.trim()) hideOut();
+    var detected = detectLang(reviewEl.value);
+    if (reviewEl.value.trim().length > 12) { state.lang = detected; paintLang(); }
+  });
+  reviewEl.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); render(); }
+  });
+
+  paintStars(); paintLang();
+})();
+</script>
+</body>
+</html>
